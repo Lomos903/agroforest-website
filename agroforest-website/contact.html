@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#204b36">
+  <meta name="description" content="Contact Agroforest to start a conversation about restoring land and growing stronger communities.">
+  <title>Contact — Agroforest</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Agroforest home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M25.8 5.2C15.5 5.4 8.3 8.1 7.1 15.5c-.6 3.9 1.8 6.7 5.4 6.7 7.6 0 12.6-8.6 13.3-17Z" fill="currentColor"/>
+          <path d="M5.5 27c3.4-7.5 8.3-11.2 15-15.3" stroke="#F7F8F2" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span>agroforest</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html#our-work">Our work</a>
+      <a href="index.html#about">About us</a>
+      <a href="index.html#impact">Our impact</a>
+    </nav>
+
+    <a class="header-cta" href="contact.html" aria-current="page">Contact us <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main>
+    <section class="contact-hero">
+      <div class="contact-image" role="img" aria-label="Hands holding a young plant in healthy soil"></div>
+      <div class="contact-heading">
+        <p class="eyebrow"><span class="eyebrow-line"></span> Start a conversation</p>
+        <h1>Good things grow<br>when we <em>work together.</em></h1>
+      </div>
+      <div class="hero-index"><span>04</span> / 04</div>
+    </section>
+
+    <section class="contact-section" aria-labelledby="contact-title">
+      <div class="contact-intro">
+        <p class="eyebrow eyebrow-dark"><span class="eyebrow-line"></span> Let's talk</p>
+        <h2 id="contact-title">Tell us what you<br><em>want to grow.</em></h2>
+        <p>Whether you are restoring land, supporting communities, or exploring a new partnership, we would love to hear from you.</p>
+
+        <div class="contact-details">
+          <div>
+            <span>Email</span>
+            <a href="mailto:hello@agroforest.org">hello@agroforest.org</a>
+          </div>
+          <div>
+            <span>Phone</span>
+            <a href="tel:+15550142025">+1 555 014 2025</a>
+          </div>
+          <div>
+            <span>Our office</span>
+            <address>18 Greenway Lane<br>Portland, OR 97205</address>
+          </div>
+        </div>
+      </div>
+
+      <form class="contact-form" action="mailto:hello@agroforest.org" method="post" enctype="text/plain">
+        <div class="form-row">
+          <label>
+            <span>First name</span>
+            <input type="text" name="firstName" autocomplete="given-name" required>
+          </label>
+          <label>
+            <span>Last name</span>
+            <input type="text" name="lastName" autocomplete="family-name" required>
+          </label>
+        </div>
+
+        <label>
+          <span>Email address</span>
+          <input type="email" name="email" autocomplete="email" required>
+        </label>
+
+        <label>
+          <span>I'm interested in</span>
+          <select name="interest" required>
+            <option value="" selected disabled>Select an area</option>
+            <option value="restoration">Forest restoration</option>
+            <option value="farming">Regenerative farming</option>
+            <option value="community">Community partnerships</option>
+            <option value="other">Something else</option>
+          </select>
+        </label>
+
+        <label>
+          <span>How can we help?</span>
+          <textarea name="message" rows="5" required></textarea>
+        </label>
+
+        <button class="submit-button" type="submit">Send a message <span aria-hidden="true">↗</span></button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html" aria-label="Agroforest home">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 32 32" fill="none">
+          <path d="M25.8 5.2C15.5 5.4 8.3 8.1 7.1 15.5c-.6 3.9 1.8 6.7 5.4 6.7 7.6 0 12.6-8.6 13.3-17Z" fill="currentColor"/>
+          <path d="M5.5 27c3.4-7.5 8.3-11.2 15-15.3" stroke="#F7F8F2" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span>agroforest</span>
+    </a>
+    <p>Growing a greener future, together.</p>
+    <span class="copyright">© 2025 Agroforest</span>
+  </footer>
+</body>
+</html>
